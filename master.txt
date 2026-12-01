@@ -6,5 +6,6 @@ This content is from dev
 Master says: Server is running on port 8080
 Dev says: Server is running on port 9090
 Feature two
-
 Master change for rebase
+Feature one
+
